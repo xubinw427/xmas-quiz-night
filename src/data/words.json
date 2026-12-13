@@ -1,0 +1,812 @@
+[
+ {
+  "word": "莘莘学子",
+  "pinyin": "shēn shēn xué zǐ",
+  "wrong": "xīn xīn",
+  "note": "莘莘：众多的样子"
+ },
+ {
+  "word": "酗酒",
+  "pinyin": "xù jiǔ",
+  "wrong": "xiōng",
+  "note": "酗：没有节制地喝酒"
+ },
+ {
+  "word": "耄耋",
+  "pinyin": "mào dié",
+  "wrong": "máo zhì",
+  "note": "八九十岁的高龄"
+ },
+ {
+  "word": "饕餮",
+  "pinyin": "tāo tiè",
+  "wrong": "",
+  "note": "传说中贪吃的凶兽，现在指贪吃的人"
+ },
+ {
+  "word": "罄竹难书",
+  "pinyin": "qìng zhú nán shū",
+  "wrong": "shēng",
+  "note": "罄：用尽"
+ },
+ {
+  "word": "鳞次栉比",
+  "pinyin": "lín cì zhì bǐ",
+  "wrong": "jié",
+  "note": "栉：梳子"
+ },
+ {
+  "word": "针砭时弊",
+  "pinyin": "zhēn biān shí bì",
+  "wrong": "fá",
+  "note": "砭：古代治病用的石针"
+ },
+ {
+  "word": "粗糙",
+  "pinyin": "cū cāo",
+  "wrong": "zào",
+  "note": ""
+ },
+ {
+  "word": "气氛",
+  "pinyin": "qì fēn",
+  "wrong": "fèn",
+  "note": ""
+ },
+ {
+  "word": "档案",
+  "pinyin": "dàng àn",
+  "wrong": "dǎng",
+  "note": ""
+ },
+ {
+  "word": "符合",
+  "pinyin": "fú hé",
+  "wrong": "fǔ",
+  "note": ""
+ },
+ {
+  "word": "关卡",
+  "pinyin": "guān qiǎ",
+  "wrong": "kǎ",
+  "note": "游戏里说的“关卡”也一样读 qiǎ"
+ },
+ {
+  "word": "剖析",
+  "pinyin": "pōu xī",
+  "wrong": "pāo",
+  "note": ""
+ },
+ {
+  "word": "包庇",
+  "pinyin": "bāo bì",
+  "wrong": "pì",
+  "note": ""
+ },
+ {
+  "word": "暴殄天物",
+  "pinyin": "bào tiǎn tiān wù",
+  "wrong": "zhēn",
+  "note": "殄：灭绝"
+ },
+ {
+  "word": "惬意",
+  "pinyin": "qiè yì",
+  "wrong": "xiá",
+  "note": ""
+ },
+ {
+  "word": "呱呱坠地",
+  "pinyin": "gū gū zhuì dì",
+  "wrong": "guā guā",
+  "note": "呱呱：婴儿的哭声"
+ },
+ {
+  "word": "一蹴而就",
+  "pinyin": "yī cù ér jiù",
+  "wrong": "jiù",
+  "note": "蹴：踏"
+ },
+ {
+  "word": "迄今",
+  "pinyin": "qì jīn",
+  "wrong": "qǐ",
+  "note": ""
+ },
+ {
+  "word": "自怨自艾",
+  "pinyin": "zì yuàn zì yì",
+  "wrong": "ài",
+  "note": "艾：改正、治理"
+ },
+ {
+  "word": "不落窠臼",
+  "pinyin": "bù luò kē jiù",
+  "wrong": "cháo",
+  "note": "窠臼：现成的格式"
+ },
+ {
+  "word": "戛然而止",
+  "pinyin": "jiá rán ér zhǐ",
+  "wrong": "gā",
+  "note": ""
+ },
+ {
+  "word": "风驰电掣",
+  "pinyin": "fēng chí diàn chè",
+  "wrong": "zhì",
+  "note": ""
+ },
+ {
+  "word": "揠苗助长",
+  "pinyin": "yà miáo zhù zhǎng",
+  "wrong": "yàn",
+  "note": "揠：拔"
+ },
+ {
+  "word": "沏茶",
+  "pinyin": "qī chá",
+  "wrong": "qiè",
+  "note": ""
+ },
+ {
+  "word": "皈依",
+  "pinyin": "guī yī",
+  "wrong": "fǎn",
+  "note": ""
+ },
+ {
+  "word": "刽子手",
+  "pinyin": "guì zi shǒu",
+  "wrong": "kuài",
+  "note": ""
+ },
+ {
+  "word": "内讧",
+  "pinyin": "nèi hòng",
+  "wrong": "hóng",
+  "note": ""
+ },
+ {
+  "word": "联袂",
+  "pinyin": "lián mèi",
+  "wrong": "jué",
+  "note": "袂：袖子"
+ },
+ {
+  "word": "狡黠",
+  "pinyin": "jiǎo xiá",
+  "wrong": "jié",
+  "note": ""
+ },
+ {
+  "word": "拮据",
+  "pinyin": "jié jū",
+  "wrong": "jù",
+  "note": ""
+ },
+ {
+  "word": "纤细",
+  "pinyin": "xiān xì",
+  "wrong": "qiān",
+  "note": ""
+ },
+ {
+  "word": "纤夫",
+  "pinyin": "qiàn fū",
+  "wrong": "xiān",
+  "note": "纤：拉船的绳子，这里读 qiàn"
+ },
+ {
+  "word": "发酵",
+  "pinyin": "fā jiào",
+  "wrong": "xiào",
+  "note": ""
+ },
+ {
+  "word": "骨髓",
+  "pinyin": "gǔ suǐ",
+  "wrong": "suí",
+  "note": ""
+ },
+ {
+  "word": "炽热",
+  "pinyin": "chì rè",
+  "wrong": "zhì",
+  "note": ""
+ },
+ {
+  "word": "恪守",
+  "pinyin": "kè shǒu",
+  "wrong": "gé",
+  "note": ""
+ },
+ {
+  "word": "箴言",
+  "pinyin": "zhēn yán",
+  "wrong": "jiān",
+  "note": ""
+ },
+ {
+  "word": "赝品",
+  "pinyin": "yàn pǐn",
+  "wrong": "yīng",
+  "note": ""
+ },
+ {
+  "word": "瞠目结舌",
+  "pinyin": "chēng mù jié shé",
+  "wrong": "táng",
+  "note": "瞠：瞪着眼"
+ },
+ {
+  "word": "囹圄",
+  "pinyin": "líng yǔ",
+  "wrong": "wú",
+  "note": "监狱"
+ },
+ {
+  "word": "蹊跷",
+  "pinyin": "qī qiāo",
+  "wrong": "xī",
+  "note": "蹊只在“蹊跷”里读 qī；“蹊径”“独辟蹊径”读 xī"
+ },
+ {
+  "word": "桎梏",
+  "pinyin": "zhì gù",
+  "wrong": "gào",
+  "note": "脚镣和手铐"
+ },
+ {
+  "word": "潸然泪下",
+  "pinyin": "shān rán lèi xià",
+  "wrong": "",
+  "note": "潸：流泪的样子"
+ },
+ {
+  "word": "鞭笞",
+  "pinyin": "biān chī",
+  "wrong": "tái",
+  "note": ""
+ },
+ {
+  "word": "星宿",
+  "pinyin": "xīng xiù",
+  "wrong": "sù",
+  "note": ""
+ },
+ {
+  "word": "谄媚",
+  "pinyin": "chǎn mèi",
+  "wrong": "xiàn",
+  "note": ""
+ },
+ {
+  "word": "隽永",
+  "pinyin": "juàn yǒng",
+  "wrong": "jùn",
+  "note": ""
+ },
+ {
+  "word": "屏息",
+  "pinyin": "bǐng xī",
+  "wrong": "píng",
+  "note": ""
+ },
+ {
+  "word": "校对",
+  "pinyin": "jiào duì",
+  "wrong": "xiào",
+  "note": ""
+ },
+ {
+  "word": "果脯",
+  "pinyin": "guǒ fǔ",
+  "wrong": "pú",
+  "note": ""
+ },
+ {
+  "word": "绯闻",
+  "pinyin": "fēi wén",
+  "wrong": "fěi",
+  "note": ""
+ },
+ {
+  "word": "舐犊情深",
+  "pinyin": "shì dú qíng shēn",
+  "wrong": "tiǎn",
+  "note": "舐：舔"
+ },
+ {
+  "word": "塑料",
+  "pinyin": "sù liào",
+  "wrong": "suò",
+  "note": ""
+ },
+ {
+  "word": "亵渎",
+  "pinyin": "xiè dú",
+  "wrong": "",
+  "note": ""
+ },
+ {
+  "word": "刹那",
+  "pinyin": "chà nà",
+  "wrong": "shā",
+  "note": ""
+ },
+ {
+  "word": "大腹便便",
+  "pinyin": "dà fù pián pián",
+  "wrong": "biàn",
+  "note": "便便：肚子肥大的样子"
+ },
+ {
+  "word": "混淆",
+  "pinyin": "hùn xiáo",
+  "wrong": "yáo",
+  "note": ""
+ },
+ {
+  "word": "莞尔",
+  "pinyin": "wǎn ěr",
+  "wrong": "guǎn",
+  "note": "微笑的样子：莞尔一笑"
+ },
+ {
+  "word": "唾手可得",
+  "pinyin": "tuò shǒu kě dé",
+  "wrong": "chuí",
+  "note": ""
+ },
+ {
+  "word": "咀嚼",
+  "pinyin": "jǔ jué",
+  "wrong": "jiáo",
+  "note": ""
+ },
+ {
+  "word": "粗犷",
+  "pinyin": "cū guǎng",
+  "wrong": "kuàng",
+  "note": ""
+ },
+ {
+  "word": "汗流浃背",
+  "pinyin": "hàn liú jiā bèi",
+  "wrong": "xiá",
+  "note": "浃：湿透"
+ },
+ {
+  "word": "怄气",
+  "pinyin": "òu qì",
+  "wrong": "",
+  "note": ""
+ },
+ {
+  "word": "熨帖",
+  "pinyin": "yù tiē",
+  "wrong": "yùn",
+  "note": "熨只在“熨帖”里读 yù；“熨斗”“熨衣服”都读 yùn"
+ },
+ {
+  "word": "处暑",
+  "pinyin": "chǔ shǔ",
+  "wrong": "chù",
+  "note": "二十四节气之一"
+ },
+ {
+  "word": "说服",
+  "pinyin": "shuō fú",
+  "wrong": "shuì",
+  "note": ""
+ },
+ {
+  "word": "角色",
+  "pinyin": "jué sè",
+  "wrong": "jiǎo",
+  "note": ""
+ },
+ {
+  "word": "押解",
+  "pinyin": "yā jiè",
+  "wrong": "jiě",
+  "note": ""
+ },
+ {
+  "word": "浑身解数",
+  "pinyin": "hún shēn xiè shù",
+  "wrong": "jiě",
+  "note": ""
+ },
+ {
+  "word": "慰藉",
+  "pinyin": "wèi jiè",
+  "wrong": "jí",
+  "note": ""
+ },
+ {
+  "word": "狼藉",
+  "pinyin": "láng jí",
+  "wrong": "jiè",
+  "note": "乱七八糟的样子：杯盘狼藉"
+ },
+ {
+  "word": "曝光",
+  "pinyin": "bào guāng",
+  "wrong": "pù",
+  "note": ""
+ },
+ {
+  "word": "一曝十寒",
+  "pinyin": "yī pù shí hán",
+  "wrong": "bào",
+  "note": "晒一天、冻十天，比喻没有恒心"
+ },
+ {
+  "word": "憧憬",
+  "pinyin": "chōng jǐng",
+  "wrong": "tóng",
+  "note": ""
+ },
+ {
+  "word": "渲染",
+  "pinyin": "xuàn rǎn",
+  "wrong": "xuān",
+  "note": ""
+ },
+ {
+  "word": "机械",
+  "pinyin": "jī xiè",
+  "wrong": "jiè",
+  "note": ""
+ },
+ {
+  "word": "惩罚",
+  "pinyin": "chéng fá",
+  "wrong": "chěng",
+  "note": ""
+ },
+ {
+  "word": "膝盖",
+  "pinyin": "xī gài",
+  "wrong": "qī",
+  "note": ""
+ },
+ {
+  "word": "血泊",
+  "pinyin": "xuè pō",
+  "wrong": "bó",
+  "note": "“湖泊”的泊也读 pō"
+ },
+ {
+  "word": "衣着",
+  "pinyin": "yī zhuó",
+  "wrong": "zháo",
+  "note": ""
+ },
+ {
+  "word": "贿赂",
+  "pinyin": "huì lù",
+  "wrong": "luò",
+  "note": ""
+ },
+ {
+  "word": "埋怨",
+  "pinyin": "mán yuàn",
+  "wrong": "mái",
+  "note": ""
+ },
+ {
+  "word": "纰漏",
+  "pinyin": "pī lòu",
+  "wrong": "bǐ",
+  "note": ""
+ },
+ {
+  "word": "编纂",
+  "pinyin": "biān zuǎn",
+  "wrong": "cuàn",
+  "note": ""
+ },
+ {
+  "word": "字帖",
+  "pinyin": "zì tiè",
+  "wrong": "tiě",
+  "note": "“请帖”“帖子”读 tiě，“妥帖”读 tiē"
+ },
+ {
+  "word": "和面",
+  "pinyin": "huó miàn",
+  "wrong": "hé",
+  "note": ""
+ },
+ {
+  "word": "哽咽",
+  "pinyin": "gěng yè",
+  "wrong": "yān",
+  "note": ""
+ },
+ {
+  "word": "叱咤风云",
+  "pinyin": "chì zhà fēng yún",
+  "wrong": "chà",
+  "note": ""
+ },
+ {
+  "word": "徇私舞弊",
+  "pinyin": "xùn sī wǔ bì",
+  "wrong": "xún",
+  "note": ""
+ },
+ {
+  "word": "虚与委蛇",
+  "pinyin": "xū yǔ wēi yí",
+  "wrong": "wěi shé",
+  "note": "委蛇：随顺的样子；整个成语指假意敷衍应付"
+ },
+ {
+  "word": "少不更事",
+  "pinyin": "shào bù gēng shì",
+  "wrong": "gèng",
+  "note": "更：经历"
+ },
+ {
+  "word": "安步当车",
+  "pinyin": "ān bù dàng chē",
+  "wrong": "dāng",
+  "note": "当：当作"
+ },
+ {
+  "word": "心广体胖",
+  "pinyin": "xīn guǎng tǐ pán",
+  "wrong": "pàng",
+  "note": "胖：安泰舒适"
+ },
+ {
+  "word": "否极泰来",
+  "pinyin": "pǐ jí tài lái",
+  "wrong": "fǒu",
+  "note": "否、泰都是卦名"
+ },
+ {
+  "word": "力能扛鼎",
+  "pinyin": "lì néng gāng dǐng",
+  "wrong": "káng",
+  "note": "扛：用双手举"
+ },
+ {
+  "word": "草菅人命",
+  "pinyin": "cǎo jiān rén mìng",
+  "wrong": "guǎn",
+  "note": "菅：一种野草"
+ },
+ {
+  "word": "病入膏肓",
+  "pinyin": "bìng rù gāo huāng",
+  "wrong": "máng",
+  "note": "肓：心脏和膈膜之间"
+ },
+ {
+  "word": "越俎代庖",
+  "pinyin": "yuè zǔ dài páo",
+  "wrong": "bāo",
+  "note": "庖：厨师"
+ },
+ {
+  "word": "不胫而走",
+  "pinyin": "bù jìng ér zǒu",
+  "wrong": "jīng",
+  "note": "胫：小腿"
+ },
+ {
+  "word": "断壁残垣",
+  "pinyin": "duàn bì cán yuán",
+  "wrong": "héng",
+  "note": "垣：墙"
+ },
+ {
+  "word": "卷帙浩繁",
+  "pinyin": "juàn zhì hào fán",
+  "wrong": "dié",
+  "note": "帙：书套"
+ },
+ {
+  "word": "熟稔",
+  "pinyin": "shú rěn",
+  "wrong": "niàn",
+  "note": ""
+ },
+ {
+  "word": "掣肘",
+  "pinyin": "chè zhǒu",
+  "wrong": "zhì",
+  "note": ""
+ },
+ {
+  "word": "觊觎",
+  "pinyin": "jì yú",
+  "wrong": "qǐ",
+  "note": ""
+ },
+ {
+  "word": "弄堂",
+  "pinyin": "lòng táng",
+  "wrong": "nòng",
+  "note": ""
+ },
+ {
+  "word": "酩酊大醉",
+  "pinyin": "mǐng dǐng dà zuì",
+  "wrong": "míng dīng",
+  "note": ""
+ },
+ {
+  "word": "鬼鬼祟祟",
+  "pinyin": "guǐ guǐ suì suì",
+  "wrong": "chóng",
+  "note": ""
+ },
+ {
+  "word": "妊娠",
+  "pinyin": "rèn shēn",
+  "wrong": "chén",
+  "note": ""
+ },
+ {
+  "word": "匕首",
+  "pinyin": "bǐ shǒu",
+  "wrong": "bì",
+  "note": ""
+ },
+ {
+  "word": "阿谀奉承",
+  "pinyin": "ē yú fèng chéng",
+  "wrong": "ā",
+  "note": ""
+ },
+ {
+  "word": "洗涤",
+  "pinyin": "xǐ dí",
+  "wrong": "tiáo",
+  "note": ""
+ },
+ {
+  "word": "啜泣",
+  "pinyin": "chuò qì",
+  "wrong": "zhuì",
+  "note": ""
+ },
+ {
+  "word": "媲美",
+  "pinyin": "pì měi",
+  "wrong": "bǐ",
+  "note": ""
+ },
+ {
+  "word": "恫吓",
+  "pinyin": "dòng hè",
+  "wrong": "tóng xià",
+  "note": ""
+ },
+ {
+  "word": "不啻",
+  "pinyin": "bù chì",
+  "wrong": "dì",
+  "note": "啻：仅仅"
+ },
+ {
+  "word": "栅栏",
+  "pinyin": "zhà lan",
+  "wrong": "shān",
+  "note": ""
+ },
+ {
+  "word": "噱头",
+  "pinyin": "xué tóu",
+  "wrong": "jué",
+  "note": ""
+ },
+ {
+  "word": "赧然",
+  "pinyin": "nǎn rán",
+  "wrong": "hè",
+  "note": ""
+ },
+ {
+  "word": "狙击",
+  "pinyin": "jū jī",
+  "wrong": "zǔ",
+  "note": ""
+ },
+ {
+  "word": "遒劲",
+  "pinyin": "qiú jìng",
+  "wrong": "jìn",
+  "note": ""
+ },
+ {
+  "word": "劲敌",
+  "pinyin": "jìng dí",
+  "wrong": "jìn",
+  "note": ""
+ },
+ {
+  "word": "嗔怪",
+  "pinyin": "chēn guài",
+  "wrong": "zhēn",
+  "note": ""
+ },
+ {
+  "word": "戏谑",
+  "pinyin": "xì xuè",
+  "wrong": "nüè",
+  "note": ""
+ },
+ {
+  "word": "蓦然回首",
+  "pinyin": "mò rán huí shǒu",
+  "wrong": "mù",
+  "note": ""
+ },
+ {
+  "word": "角逐",
+  "pinyin": "jué zhú",
+  "wrong": "jiǎo",
+  "note": ""
+ },
+ {
+  "word": "栖息",
+  "pinyin": "qī xī",
+  "wrong": "xī",
+  "note": ""
+ },
+ {
+  "word": "参差不齐",
+  "pinyin": "cēn cī bù qí",
+  "wrong": "cān chā",
+  "note": ""
+ },
+ {
+  "word": "亲家",
+  "pinyin": "qìng jia",
+  "wrong": "qīn",
+  "note": ""
+ },
+ {
+  "word": "模样",
+  "pinyin": "mú yàng",
+  "wrong": "mó",
+  "note": ""
+ },
+ {
+  "word": "供给",
+  "pinyin": "gōng jǐ",
+  "wrong": "gěi",
+  "note": ""
+ },
+ {
+  "word": "提防",
+  "pinyin": "dī fang",
+  "wrong": "tí",
+  "note": ""
+ },
+ {
+  "word": "倔强",
+  "pinyin": "jué jiàng",
+  "wrong": "qiáng",
+  "note": ""
+ },
+ {
+  "word": "夹克",
+  "pinyin": "jiā kè",
+  "wrong": "jiá",
+  "note": ""
+ },
+ {
+  "word": "拘泥",
+  "pinyin": "jū nì",
+  "wrong": "ní",
+  "note": ""
+ }
+]
