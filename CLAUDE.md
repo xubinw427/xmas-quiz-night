@@ -167,7 +167,7 @@ scripts/share.mjs       先开隧道拿到地址，再用 QUIZ_PUBLIC_URL 启动
   - `圣诞闯关夜_名胜图片124张.zip`：`名胜图片/ms001_万里长城.jpg …`（宽 1280px，JPEG），另有 `名胜图片/名单和图片来源.csv`（作者、CC 许可、来源）
   - `圣诞闯关夜_电影海报282张.zip`：`电影海报/<豆瓣id>_<片名>.jpg …`，另有 `电影海报/名单.csv`
   - 数据里的 `poster` / `image` 字段就是这些相对 `public/images` 的路径，文件名里的 `\/:*?"<>|` 已替换成 `-`。
-- **GitHub 仓库：** https://github.com/xubinw427/xmas-quiz-night ，公开，用户个人账号（用户说别放在公司账号 xwang-daoai 下；这台电脑的 gh 两个账号都登着，平时活跃的是公司账号）。MIT 许可。图片一张都不上传（用户选的；名胜照片的许可其实允许转发，也没放），README 写了没图怎么玩、自己备图的路径、三种部署方式。这个仓库的提交身份是 `xubinw427 <108368485+xubinw427@users.noreply.github.com>`（本地配置，别暴露用户的学校邮箱），git 凭据用 `gh auth git-credential`、远程地址带用户名 xubinw427，所以不管 gh 当前活跃哪个账号都推得上去。`AGENTS.md` 是早期的旧交接说明（还写着五个游戏），用户选了不提交，写在 `.git/info/exclude` 里。
+- **GitHub 仓库：** https://github.com/xubinw427/xmas-quiz-night ，公开，用户个人账号（用户说别放在公司账号 xwang-daoai 下；这台电脑的 gh 两个账号都登着，平时活跃的是公司账号）。MIT 许可。图片一张都不上传（用户选的；名胜照片的许可其实允许转发，也没放），README 写了没图怎么玩、自己备图的路径、三种部署方式。这个仓库的提交身份是 `xubinw427 <108368485+xubinw427@users.noreply.github.com>`（本地配置，别暴露用户的学校邮箱），git 凭据 helper 是本地配置的一小段脚本，直接取 `gh auth token --user xubinw427`，所以不管 gh 当前活跃哪个账号都推得上去（gh 自带的 `gh auth git-credential` 只给活跃账号的 token，试过不行）。从 GitHub 新克隆一份验证过：`npm ci`、测试、lint、打包都通过，没有图片时各页面正常、无报错。`AGENTS.md` 是早期的旧交接说明（还写着五个游戏），用户选了不提交，写在 `.git/info/exclude` 里。
 - 名胜照片来自维基共享资源，许可要求署名：揭晓前显示作者和许可的文字，揭晓后才变成可点的来源链接（避免悬停时链接里的文件名泄露答案）。
 - 缺图时：海报显示竖排片名（`PosterFallback`），名胜显示一行说明。
 
