@@ -49,6 +49,17 @@ describe('yearChoices', () => {
     expect(pos.size).toBeGreaterThan(1)
   })
 
+  it('歌曲题的干扰项不早于歌手出道、不晚于去世；前面放得下时答案不排第一', () => {
+    for (let i = 0; i < 30; i++) {
+      const jay = yearChoices(2001, `y${i}`, { max: 2026, from: 2000 })
+      expect(jay[0]).toBe(2001)
+      const leslie = yearChoices(2000, `y${i}`, { max: 2026, from: 1977, to: 2003 })
+      expect(leslie).toContain(2000)
+      expect(leslie[0]).not.toBe(2000)
+      for (let k = 0; k < 4; k++) expect(leslie[k] >= 1977 && leslie[k] <= 2003 && (k === 0 || leslie[k] - leslie[k - 1] >= 3)).toBe(true)
+    }
+  })
+
   it('不用说明里提到的年份当干扰项', () => {
     const q = { id: 'y20', q: '世界上第一个网站对公众开放', year: 1991, note: '1990 年 12 月先在内部上线，1991 年 8 月对外开放' }
     for (let i = 0; i < 30; i++) expect(yearOptions({ ...q, id: `y${i}` }, 2026)).not.toContain('1990')

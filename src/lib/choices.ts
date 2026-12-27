@@ -44,6 +44,9 @@ export type YearChoiceOpts = {
   every?: number
   /** 一定要当干扰项的年份（比如推迟举办的赛事原定的那一年） */
   trap?: readonly number[]
+  /** 干扰项不早于 / 不晚于这一年（歌曲题：歌手出道、去世或解散的年份，出道前的年份一眼就能排除） */
+  from?: number
+  to?: number
 }
 
 /**
@@ -54,6 +57,7 @@ export type YearChoiceOpts = {
  * 普通的题：干扰项离答案不远不近，越早的事间隔越大（大家对老事件只知道个大概），相邻至少差 3 年；
  * 干扰项最晚到去年：题库里都是过去的事，选项里有“今年”一眼就能排除。
  * 周期性的赛事（every）：干扰项只出同一个周期上的年份；有陷阱年份（trap）的以它为周期的基准。
+ * 有 from / to 的（歌曲题）：干扰项只在这几年里出（歌手出道前、去世后的年份一眼就能排除）。
  */
 export function yearChoices(answer: number, seed: string, opts: YearChoiceOpts): number[] {
   const rng = seeded(hash(seed))
@@ -82,16 +86,26 @@ export function yearChoices(answer: number, seed: string, opts: YearChoiceOpts):
   }
 
   const [lo, hi] = answer < 1950 ? [8, 20] : answer < 1990 ? [4, 12] : [3, 8]
-  const top = Math.max(answer, opts.max - 1)
+  const top = Math.max(answer, Math.min(opts.max - 1, opts.to ?? Infinity))
+  const bottom = Math.min(answer, opts.from ?? -Infinity)
   const room = top - answer
-  // 答案排第几（p）：后面放得下 3 - p 个（间隔至少 lo）的位置里随机挑
-  for (const p of shuffled([0, 1, 2, 3].filter((p) => room >= (3 - p) * lo), rng)) {
+  const below = answer - bottom
+  // 答案排第几（p）：前面放得下 p 个、后面放得下 3 - p 个（间隔至少 lo）的位置里随机挑。
+  // 有 from 的歌曲题例外，答案尽量往后排：出道头几年的歌前面放不下干扰项，答案只能排前面，
+  // 随机挑的话歌曲题里答案近一半排 A；尽量往后排，整体大约是 A 19%、B 30%、C 23%、D 27%
+  const places = [0, 1, 2, 3].filter((p) => room >= (3 - p) * lo && below >= p * lo)
+  for (const p of opts.from === undefined ? shuffled(places, rng) : places.reverse()) {
     for (let attempt = 0; attempt < 30; attempt++) {
       const ys = [answer]
-      for (let i = 0; i < p; i++) ys.unshift(ys[0] - between(rng, lo, hi))
-      let left = room
+      let left = below
+      for (let n = p; n > 0; n--) {
+        // 前面还要放 n 个：这一个最多用掉“给后面每个留够 lo”之外的部分
+        const g = between(rng, lo, Math.min(hi, left - (n - 1) * lo))
+        ys.unshift(ys[0] - g)
+        left -= g
+      }
+      left = room
       for (let n = 3 - p; n > 0; n--) {
-        // 后面还要放 n 个：这一个最多用掉“给后面每个留够 lo”之外的部分
         const g = between(rng, lo, Math.min(hi, left - (n - 1) * lo))
         ys.push(ys[ys.length - 1] + g)
         left -= g
@@ -99,18 +113,16 @@ export function yearChoices(answer: number, seed: string, opts: YearChoiceOpts):
       if (ys.every((y) => y === answer || !avoid.has(y))) return ys
     }
   }
-  // 兜底：干扰项都放在答案前面
+  // 兜底：干扰项先往答案前面放，范围里放不下再往后放，还不够就不管范围了
   const ys = [answer]
-  let y = answer
-  while (ys.length < 4) {
-    y -= lo
-    if (!avoid.has(y)) ys.unshift(y)
-  }
+  for (let y = answer - lo; ys.length < 4 && y >= bottom; y -= lo) if (!avoid.has(y)) ys.unshift(y)
+  for (let y = answer + lo; ys.length < 4 && y <= top; y += lo) if (!avoid.has(y)) ys.push(y)
+  for (let y = ys[0] - lo; ys.length < 4; y -= lo) if (!avoid.has(y)) ys.unshift(y)
   return ys
 }
 
 /** 一道年份题的选项：说明和题面里出现的其他年份不拿来当干扰项（陷阱年份除外） */
-export function yearOptions(q: { id: string; q: string; year: number; note?: string; every?: number; trap?: number[] }, max: number): string[] {
+export function yearOptions(q: { id: string; q: string; year: number; note?: string; every?: number; trap?: number[]; from?: number; to?: number }, max: number): string[] {
   const avoid = [...`${q.q} ${q.note ?? ''}`.matchAll(/\d{4}/g)].map((m) => Number(m[0])).filter((n) => n !== q.year)
-  return yearChoices(q.year, q.id, { max, avoid, every: q.every, trap: q.trap }).map(String)
+  return yearChoices(q.year, q.id, { max, avoid, every: q.every, trap: q.trap, from: q.from, to: q.to }).map(String)
 }

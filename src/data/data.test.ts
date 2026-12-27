@@ -35,6 +35,7 @@ describe('年份题库', () => {
       for (const t of y.trap ?? []) expect(opts, `${y.q}：陷阱年份 ${t}`).toContain(t)
       // 不是周期性赛事的，干扰项不出“今年”（题库里都是过去的事，一眼就能排除）
       if (!y.every) for (const o of opts) if (o !== y.year) expect(o, y.q).toBeLessThan(thisYear)
+      for (const o of opts) expect(o >= (y.from ?? 0) && o <= (y.to ?? thisYear), `${y.q}：${o}`).toBe(true)
     }
   })
 
@@ -57,8 +58,8 @@ describe('年份题库', () => {
     for (const n of pos) expect(n / years.length, pos.join('/')).toBeLessThan(0.35)
   })
 
-  it('分类只有四种，事件不重复', () => {
-    for (const y of years) expect(['科技', '娱乐', '体育', '历史']).toContain(y.cat)
+  it('分类只有五种，事件不重复', () => {
+    for (const y of years) expect(['科技', '娱乐', '音乐', '体育', '历史']).toContain(y.cat)
     expect(dups(years.map((y) => y.q))).toEqual([])
   })
 })

@@ -10,7 +10,7 @@ import { yearOptions } from '../lib/choices'
 import type { YearQ } from '../types'
 
 type Cat = 'all' | YearQ['cat']
-const CATS: Cat[] = ['all', '科技', '娱乐', '体育', '历史']
+const CATS: Cat[] = ['all', '科技', '娱乐', '音乐', '体育', '历史']
 const THIS_YEAR = new Date().getFullYear()
 
 /** 哪年发生的：选择题，四个年份里选一个（用户嫌直接写年份太难，改成了选择题） */
